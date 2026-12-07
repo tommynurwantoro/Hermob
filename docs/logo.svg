@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 96 96" width="192" height="192" role="img" aria-label="Hermob logo">
+  <!-- Same paths as app/src/main/res/drawable/ic_launcher_foreground.xml -->
+  <rect x="6" y="6" width="96" height="96" rx="22" fill="#12A593"/>
+  <path fill="#BDF0E8" d="M31,57C23,58 15,53 12,44C17,46 21,46 24,45C20,42 18,38 18,33C23,37 28,39 32,42Z"/>
+  <path fill="#BDF0E8" d="M77,57C85,58 93,53 96,44C91,46 87,46 84,45C88,42 90,38 90,33C85,37 80,39 76,42Z"/>
+  <path fill="#FFFFFF" d="M46,34H62A16,16 0 0 1 78,50V62A16,16 0 0 1 62,78H46A16,16 0 0 1 30,62V50A16,16 0 0 1 46,34Z"/>
+  <path fill="#0C5F54" d="M40,57a4,5.5 0 1 0 8,0a4,5.5 0 1 0 -8,0Z"/>
+  <path fill="#0C5F54" d="M60,57a4,5.5 0 1 0 8,0a4,5.5 0 1 0 -8,0Z"/>
+  <path fill="#FFFFFF" d="M41.5,54.5a1.4,1.4 0 1 0 2.8,0a1.4,1.4 0 1 0 -2.8,0Z"/>
+  <path fill="#FFFFFF" d="M61.5,54.5a1.4,1.4 0 1 0 2.8,0a1.4,1.4 0 1 0 -2.8,0Z"/>
+</svg>

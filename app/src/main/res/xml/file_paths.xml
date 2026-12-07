@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only these two cache folders can ever be handed to another app, one file at a time. -->
+<paths>
+    <cache-path name="media" path="media/" />
+    <cache-path name="outgoing" path="outgoing/" />
+</paths>
